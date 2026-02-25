@@ -81,6 +81,7 @@ To implement client-side validation for Email and Password using Regex.
 ## 📸 Screenshots
 <img width="732" height="826" alt="Screenshot 2026-02-25 at 12 07 07" src="https://github.com/user-attachments/assets/0a2ff090-a8ef-47bf-b2fd-ac1f69d1b67b" />
 <img width="732" height="826" alt="Screenshot 2026-02-25 at 12 06 53" src="https://github.com/user-attachments/assets/38948a25-5e67-4b07-86b5-0e1e237cc421" />
+<img width="732" height="830" alt="Screenshot 2026-02-25 at 12 39 26" src="https://github.com/user-attachments/assets/01f35763-80e8-46f3-ad2d-9ff739e47be0" />
 <img width="732" height="834" alt="Screenshot 2026-02-25 at 12 07 30" src="https://github.com/user-attachments/assets/0bdb4d79-2218-481d-b79d-e706a048fe6a" />
 
 
